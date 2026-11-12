@@ -1,7 +1,13 @@
+"""Authentication of the users."""
+
+
 from person import Person
 
 
 def login():
+    """
+    Authenticates a user with name and password.
+    """
     pass
 
 

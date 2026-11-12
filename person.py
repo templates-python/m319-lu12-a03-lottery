@@ -1,3 +1,6 @@
+"""Module containing the class Person."""
+
+
 class Person:
     """
     TODO short description

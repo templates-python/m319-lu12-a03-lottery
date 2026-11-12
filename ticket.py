@@ -1,3 +1,6 @@
+"""Module containing the class Ticket."""
+
+
 class Ticket:
     """
     TODO short description
