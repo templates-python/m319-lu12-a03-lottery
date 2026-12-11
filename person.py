@@ -1,12 +1,9 @@
-"""Module containing the class Person."""
+"""Provides the dataclass Person."""
 
 
 class Person:
     """
-    TODO short description
+    A person playing the lottery with name, password and balance.
+
+    TODO: implement the class as a dataclass
     """
-    pass
-
-
-if __name__ == '__main__':
-    pass

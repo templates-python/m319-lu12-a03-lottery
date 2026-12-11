@@ -1,12 +1,9 @@
-"""Module containing the class Ticket."""
+"""Provides the dataclass Ticket."""
 
 
 class Ticket:
     """
-    TODO short description
+    A lottery ticket with a list of numbers and the joker.
+
+    TODO: implement the class as a dataclass
     """
-    pass
-
-
-if __name__ == '__main__':
-    pass

@@ -1,26 +1,22 @@
-"""Functions for creating and printing lottery tickets."""
+"""Creates and prints lottery tickets."""
 
 
 def create_ticket():
     """
-    Creates a lottery ticket.
+    Creates a lottery ticket if the balance of the person is sufficient.
     """
-    pass
+    # TODO: implement the function
 
 
 def select_numbers():
     """
-    Lets the user select the numbers for a ticket.
+    Lets the user select the numbers and the joker for a ticket.
     """
-    pass
+    # TODO: implement the function
 
 
 def print_ticket():
     """
     Prints a lottery ticket.
     """
-    pass
-
-
-if __name__ == '__main__':
-    pass
+    # TODO: implement the function

@@ -1,19 +1,15 @@
-"""Money transactions of the lottery program."""
+"""Deposits and withdrawals of the lottery players."""
 
 
 def transfer_money():
     """
     Transfers money to or from the account of a person.
     """
-    pass
+    # TODO: implement the function
 
 
 def select_transaction():
     """
     Lets the user select a transaction.
     """
-    pass
-
-
-if __name__ == '__main__':
-    pass
+    # TODO: implement the function

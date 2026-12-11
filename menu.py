@@ -1,19 +1,15 @@
-"""Menus of the lottery program."""
+"""Menu of the lottery program."""
 
 
 def show_menu():
     """
-    Shows the menu.
+    Prints the menu.
     """
-    pass
+    # TODO: implement the function
 
 
 def select_menu():
     """
     Lets the user select a menu entry.
     """
-    pass
-
-
-if __name__ == '__main__':
-    pass
+    # TODO: implement the function
