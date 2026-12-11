@@ -1,19 +1,22 @@
+"""Provides the dataclass Person."""
+
 from dataclasses import dataclass
 
 
 @dataclass
 class Person:
     """
-    A person playing the lottery
+    A person playing the lottery.
+
+    Attributes
+    ----------
+    name : str
+        the name of the person
+    password : str
+        the password for the login
+    balance : float
+        the balance of the account
     """
     name: str
     password: str
     balance: float
-
-
-if __name__ == '__main__':
-    # used for testing
-    person = Person('Hans', 'test', 25.75)
-    assert person.name == 'Hans'
-    assert person.password == 'test'
-    assert person.balance == 25.75
